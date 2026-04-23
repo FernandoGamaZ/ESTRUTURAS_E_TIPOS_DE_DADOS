@@ -1,0 +1,5 @@
+Dados Estruturados = Dados montados por linhas, colunas organizadas, tipo excel.
+
+dados semiestruturados = Dados organizados, mas sem formatação de colunas e linhas como um excel.
+
+Dados não estruturados = Dados sem linhas e colunas, sem organização, tipo um video.
